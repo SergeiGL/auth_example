@@ -1,0 +1,33 @@
+[package]
+name = "rust-auth"
+version = "0.1.0"
+edition = "2024"
+
+
+[dependencies]
+axum = { version = "*", features = ["macros"] }
+bcrypt = "*"
+chrono = { version = "*", features = ["serde"] }
+dotenv = "*"
+jsonwebtoken = "*"
+oauth2 = "*"
+rand = "*"
+reqwest = { version = "*", features = ["json"] }
+sha2 = "*"
+base64 = "*"
+urlencoding = "*"
+serde = { version = "*", features = ["derive"] }
+sqlx = { version = "*", features = ["runtime-tokio-rustls", "postgres", "macros", "uuid", "chrono", "any"] }
+tokio = { version = "*", features = ["full"] }
+tower-http = { version = "*", features = ["cors"] }
+uuid = { version = "*", features = ["serde", "v4"] }
+lettre = { version = "*", default-features = false, features = ["tokio1-rustls", "smtp-transport", "pool", "hostname", "builder", "rustls-native-certs", "ring"] }
+regex = "*"
+serde_json = "*"
+
+[dev-dependencies]
+tokio-test = "*"
+serde_json = "*"
+mockito = "*"
+tower = { version = "*", features = ["util"] }
+sqlx = { version = "*", features = ["runtime-tokio-rustls", "postgres", "sqlite", "macros", "uuid", "chrono", "any"] }
